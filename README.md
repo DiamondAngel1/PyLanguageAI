@@ -9,6 +9,7 @@ python.exe -m pip install --upgrade pip
 python3 -m pip install --upgrade pip
 
 pip install gensim
+pip install git+https://github.com/RaRe-Technologies/gensim
 pip install torch
 pip install jupyter
 pip install scikit-learn scipy numpy joblib nltk
